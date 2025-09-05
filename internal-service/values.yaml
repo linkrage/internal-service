@@ -1,0 +1,29 @@
+replicaCount: 3
+
+image:
+  hub: docker.io
+  image: your-dockerhub-username/internal-service
+  tag: latest
+  pullPolicy: IfNotPresent
+
+prod: false
+
+env: []
+# Example:
+# - name: DEBUG
+#   value: "true"
+
+resources:
+  limits:
+    cpu: 500m
+    memory: 256Mi
+  requests:
+    cpu: 200m
+    memory: 128Mi
+
+podAnnotations: {}
+nodeSelector: {}
+tolerations: []
+
+# Optional: imagePullSecrets for private registries
+imagePullSecrets: []

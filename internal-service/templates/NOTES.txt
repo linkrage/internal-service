@@ -1,0 +1,6 @@
+1) Port-forward the service to test locally:
+  kubectl port-forward svc/{{ include "internal-service.fullname" . }} 8080:8080
+
+2) Curl the endpoint:
+  curl localhost:8080
+
